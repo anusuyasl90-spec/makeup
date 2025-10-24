@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+        * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+        body {
+  margin: 0;
+  padding:10px;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #ede7f6, #f3e5f5);
+}
+
+.navbar {
+  background-color: #53225ef5;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 120px;
+}
+
+.logo {
+  font-size: 14px;
+  font-weight: bold;
+}
+img{
+    height:100px;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 45px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 900;
+  font-size: 20px;
+}
+
+.nav-links li a:hover {
+  text-decoration: underline;
+}
+
+.search-bar {
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: none;
+  font-size: 14px;
+}
+/* Main */
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 0;
+}
+
+.signup-box {
+  background: #f6ecf5;
+  padding: 40px 60px;
+  border-radius: 10px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.signup-box h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.signup-box p {
+  margin-bottom: 25px;
+}
+
+.signup-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: left;
+}
+
+.signup-box input[type="email"],
+.signup-box input[type="password"] {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.captcha {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn {
+  background-color: #7a42a8;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.social-signup {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.social-icons button {
+  margin: 5px;
+  border: none;
+  background: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.google {
+  color: #db4437;
+}
+.facebook {
+  color: #3b5998;
+}
+
+/* Footer */
+footer {
+  background-color: #4a1f46;
+  color: white;
+  padding: 40px 50px;
+}
+
+.footer-section {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-section h4 {
+  margin-bottom: 10px;
+}
+
+.footer-section ul {
+  list-style: none;
+  line-height: 1.8;
+}
+
+.contact-info p {
+  margin-bottom: 8px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid #6b3769;
+  padding-top: 15px;
+  font-size: 14px;
+}
+
+
+    </style>
+</head>
+<body>
+     <header>
+    <nav class="navbar">
+      <div class="logo"><img src="logo1.png">   </div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <input type="text" class="search-bar"  placeholder="Search..."> <i class="material-icons">search</i>
+      <i style="font-size:24px" class="fa">&#xf007;</i>
+
+    </nav>
+  </header>
+
+     <!-- Sign Up Section -->
+  <main>
+    <div class="signup-box">
+      <h2>Sign Up</h2>
+      <p>Already A Member? <a href="#">Log In</a></p>
+
+      <form>
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required />
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter your password" required />
+
+        <div class="captcha">
+          <input type="checkbox" id="robot" />
+          <label for="robot">I'm not a robot</label>
+        </div>
+
+        <button type="submit" class="btn">Sign Up</button>
+      </form>
+
+      <div class="social-signup">
+        <span>or sign up with</span>
+        <div class="social-icons">
+          <button class="google">G</button>
+          <button class="facebook">f</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-section">
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li>Home</li>
+          <li>About</li>
+          <li>Services</li>
+          <li>Portfolio</li>
+          <li>Contact</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li>Mission</li>
+          <li>Integrations</li>
+          <li>Features</li>
+          <li>Pricing</li>
+          <li>Industries</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Other Links</h4>
+        <ul>
+          <li>Blog</li>
+          <li>Testimonials</li>
+          <li>Privacy Policy</li>
+          <li>Cancellation and Refund</li>
+          <li>Terms of Service</li>
+        </ul>
+      </div>
+
+      <div class="contact-info">
+        <h4>Contact Info</h4>
+        <p>8-2-686/DR/9, Banjara Hills, Hyderabad, Telangana 500034</p>
+        <p>📞 +91-869-011-0011</p>
+        <p>✉️ bookingmyna@gmail.com</p>
+      </div>
+    </div>
+
+    <p class="footer-bottom">© 2008–2025 Makeover booking service. All Rights Reserved</p>
+  </footer>
+ 
+</body>
+</html>

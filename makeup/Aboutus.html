@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+          body {
+  margin: 0;
+  padding:10px;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #ede7f6, #f3e5f5);
+  gap:60px;
+}
+
+.navbar {
+  background-color: #53225ef5;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 120px;
+}
+
+.logo {
+  font-size: 14px;
+  font-weight: bold;
+}
+img{
+    height:100px;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 45px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 900;
+  font-size: 20px;
+}
+
+.nav-links li a:hover {
+  text-decoration: underline;
+}
+
+.search-bar {
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: none;
+  font-size: 14px;
+}
+main {
+  padding: 40px 20px;
+
+  
+}
+.about{
+    background-color: slategray;
+    display: flex;
+    justify-content: space-evenly;
+    padding:2rem;
+    color:rgb(19, 18, 18);
+    box-sizing: border-box;
+    border-radius: 20px;
+    box-shadow: 10px 8px 8px rgba(36, 35, 35, 0.041);
+}
+
+.about-text h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  text-align: center;
+  align-items: center;
+}
+.about-text h2 {
+  font-size: 30px;
+width:80%;
+  color: #111111;
+}
+.about-text p{
+    font-size: 20px;
+    width:60%;
+}
+.about-card{
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+}
+.about-card img{
+    width:400px;
+    height:550px;
+    margin:10px;
+    padding:20px;
+
+}
+.advisory {
+  background-color: rgb(241, 240, 240);
+    color:#131414;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    padding: 50px;
+    gap:40px;
+}
+.advisory h2{
+    text-align: center;
+    max-width: 80%;
+    font-size: 30px;
+}
+.advisory p{
+        max-width: 60%;
+    text-align: left;
+}
+.advisor-card{
+    font-size: 20px;
+    width: 100%;
+    
+}
+
+.advisor-card img {
+  max-width: 500px;
+  border-radius: 80%;
+
+}
+.advisor-card h3{
+    color: blue;
+    text-align: left;
+}
+.advisor-card p{
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* ===== Footer Section ===== */
+footer {
+  background-color: #4b284c;
+  color: #fff;
+  padding: 40px 0 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 0 40px;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 200px;
+  margin-bottom: 30px;
+}
+
+.footer-column h4 {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column li {
+  margin: 6px 0;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.footer-column li:hover {
+  text-decoration: underline;
+}
+
+.contact p {
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 15px 20px;
+  font-size: 13px;
+  color: #ddd;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  color: #fff;
+  align-items: right;
+  text-decoration: none;
+  margin: 0 6px;
+  font-size: 18px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .reviews {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-column {
+    text-align: center;
+  }
+}
+
+    </style>
+</head>
+<body>
+      <header>
+    <nav class="navbar">
+      <div class="logo"><img src="logo1.png">   </div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <input type="text" class="search-bar"  placeholder="Search..."> <i class="material-icons">search</i>
+      <i style="font-size:24px" class="fa">&#xf007;</i>
+
+    </nav>
+  </header>
+      <main>
+    <section class="about">
+
+        <div class="about-text">
+            <h1>ABOUT US</h1>
+      <h2>Quality Professionals For All Your Makeup And Hairstyling Needs</h2>
+      <p><strong>Get Reliable And Quality Service From Certified Professionals With Satisfaction Guaranteed.</strong></p>
+      <p>
+        Beauty Empire is a team of certified professionals from around the world who specialize in Bridal Makeup, Editorial And Commercial Makeup, Hairstyling, and Grooming. Our team is dedicated to providing high-quality services tailored to meet the unique needs of each client. We believe in enhancing natural beauty and ensuring our clients feel confident and radiant. Our professionals are equipped with the latest techniques and products to deliver exceptional results. Whether it's your wedding day, a photoshoot, or a special event, Beauty Empire is here to make you look and feel your best.
+      </p>
+      <p><em>Happy Customers And Professionals Are Our Motto.</em></p>
+      </div>
+      <div class="about-card">
+      <img src="makeup new.jpg" alt="image">
+      </div>
+    </section>
+
+    <section class="advisory">
+        <div>
+      <h2>Our Advisory Partners</h2>
+      <p>
+        All Our Professionals Have Passed A Quality Score Set By One Of The Top Celebrity Makeup Artists In The Country. She Has Been A Part Of The Industry For Over A Decade And Has Worked With Top Celebrities And Brands.
+      </p>
+      </div>
+      <div class="advisor-card">
+        
+        <img src="girl for.jpg" alt="Sathyasree Suturi" />
+        <h3>Sathyasree Suturi</h3>
+          <p>Course Director & Celebrity Makeup Artist</p>
+      
+        </div>
+          
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+
+      <div class="footer-column">
+        <h4>Quick Links</h4>
+        <ul>
+          <li>Home</li>
+          <li>About</li>
+          <li>Services</li>
+          <li>Portfolio</li>
+          <li>Contact</li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Services</h4>
+        <ul>
+          <li>Mission</li>
+          <li>Integrations</li>
+          <li>Features</li>
+          <li>Pricing</li>
+          <li>Industries</li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Other Links</h4>
+        <ul>
+          <li>Blog</li>
+          <li>Testimonials</li>
+          <li>Privacy Policy</li>
+          <li>Cancellation and Refund</li>
+          <li>Terms of Service</li>
+        </ul>
+      </div>
+
+      <div class="footer-column contact">
+        <h4>Contact Info</h4>
+        <p>📍 8-2-686/DR/9, Banjara Hills, Hyderabad, Telangana 500034</p>
+        <p>📞 +91-869-011-0011</p>
+        <p>📧 bookingmyna@gmail.com</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2008–2025 Makeover booking service. All Rights Reserved</p>
+      <div class="social-icons">
+        <a href="#">🐦</a>
+        <a href="#">📷</a>
+        <a href="#">✉️</a>
+        <a href="#">🌐</a>
+      </div>
+    </div>
+  </footer>
+  <a href="makeover artistry.html">Home</a>
+</body>
+</html>

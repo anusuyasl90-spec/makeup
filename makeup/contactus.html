@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+body {
+  margin: 0;
+  padding:10px;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #ede7f6, #f3e5f5);
+}
+
+.navbar {
+  background-color: #53225ef5;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 120px;
+}
+
+.logo {
+  font-size: 14px;
+  font-weight: bold;
+}
+img{
+    height:100px;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 45px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 900;
+  font-size: 20px;
+}
+
+.nav-links li a:hover {
+  text-decoration: underline;
+}
+
+.search-bar {
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: none;
+  font-size: 14px;
+}
+/* Contact Section */
+.contact-section {
+  padding: 40px;
+  text-align: center;
+}
+
+.contact-info {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  background: #ff8ed8;
+  color: #000;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.info-box {
+  flex: 1;
+  min-width: 220px;
+  padding: 10px;
+}
+
+.social-icons a {
+  text-decoration: none;
+  margin: 0 5px;
+  font-size: 1.3rem;
+}
+
+/* Reach Us */
+.reach-us {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 40px;
+  align-items: flex-start;
+}
+
+.reach-us .form {
+  flex: 1;
+  min-width: 180px;
+  text-align: left;
+}
+
+.reach-us form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 100%;
+}
+
+button {
+  background: #b76eb8;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.map img {
+  width: 500px;
+  height: 100%;
+  border-radius: 8px;
+}
+
+/* Footer */
+footer {
+  background: #4a1842;
+  color: #fff;
+  padding: 40px;
+}
+
+.footer-columns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-columns h4 {
+  margin-bottom: 10px;
+}
+
+.footer-columns ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-columns ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-columns ul li a:hover {
+  text-decoration: underline;
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+footer .copyright {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid #fff3;
+  padding-top: 10px;
+  font-size: 0.9rem;
+}
+
+   </style>
+</head>
+<body>
+          <header>
+    <nav class="navbar">
+      <div class="logo"><img src="logo1.png">   </div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <input type="text" class="search-bar"  placeholder="Search..."> <i class="material-icons">search</i>
+      <i style="font-size:24px" class="fa">&#xf007;</i>
+
+    </nav>
+  </header>
+
+        <!-- Contact Section -->
+  <section class="contact-section">
+    <h2>CONTACT</h2>
+
+    <div class="contact-info">
+      <div class="info-box">
+        <h3>Address</h3>
+        <p>📍 8-2-686/DR/9, Banjara Hills,<br> Hyderabad, Telangana 500034</p>
+      </div>
+
+      <div class="info-box">
+        <h3>Contact</h3>
+        <p>📞 Phone: 076740 83778</p>
+        <p>📧 Email: Bookingmyna@gmail.com</p>
+        <div class="social-icons">
+          <a href="#">🌐</a>
+          <a href="#">🐦</a>
+          <a href="#">💼</a>
+          <a href="#">📸</a>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <h3>Business Hours</h3>
+        <p>Mon - Fri: 9:00 AM - 5:00 PM</p>
+        <p>Saturday: 8:00 AM - 4:00 PM</p>
+        <p>Sunday: Closed</p>
+      </div>
+    </div>
+
+    <div class="reach-us">
+      <div class="form">
+        <h3>Reach Us</h3>
+        <form>
+          <div class="input-group">
+            <input type="text" placeholder="First Name" required>
+            <input type="text" placeholder="Last Name" required>
+          </div>
+          <input type="email" placeholder="Email*" required>
+          <textarea placeholder="Message"></textarea>
+          <button type="submit">Send</button>
+        </form>
+      </div>
+
+      <div class="map">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKTsciYs1-f7lOSt1FqffgWUwplTw36FxmnEZaJhaLvB8MVvqyI7H0HhI&s" alt="Map" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-columns">
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Portfolio</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#">Mission</a></li>
+          <li><a href="#">Integrations</a></li>
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Industries</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Other Links</h4>
+        <ul>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Testimonials</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Cancellation & Refund</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact Info</h4>
+        <p>📍 8-2-686/DR/9, Banjara Hills, Hyderabad, Telangana 500034</p>
+        <p>📞 +91-869-011-0011</p>
+        <p>📧 bookingmyna@gmail.com</p>
+      </div>
+    </div>
+
+    <p class="copyright">
+      © 2008–2025 Makeover booking service. All Rights Reserved.
+    </p>
+  </footer>
+  <a href="makeover artistry.html">Home</a>
+</body>
+</html>
